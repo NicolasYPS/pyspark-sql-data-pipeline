@@ -1,0 +1,6 @@
+cliente_id,nome,idade,cidade,Estado,Regiao
+0001,Ana,25,São Paulo,SP,Sudeste
+0002,Brunno,38,Santos,SP,Sudeste
+0003,Kevin,33,Jundiai,SP,Sudeste
+0004,Fernanda,22,Campinas,SP,Sudeste
+0005,Igor,27,Porto Alegre,RS,Sul

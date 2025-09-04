@@ -1,0 +1,25 @@
+version: "3.9"
+
+services:
+  pyspark-pipeline:
+    build: .
+    container_name: pyspark-pipeline
+    volumes:
+      - ./data:/app/data:ro
+      - ./sql:/app/sql:ro
+      - ./outputs:/app/outputs
+      - ./src:/app/src:ro
+    command: python3 src/main.py --sql-file sql/total_por_cliente.sql --log-level ERROR
+
+  pyspark-ui:
+    build: .
+    container_name: pyspark-ui
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data:ro
+      - ./sql:/app/sql:ro
+      - ./outputs:/app/outputs
+      - ./src:/app/src:ro
+      - ./app.py:/app/app.py:ro
+    command: streamlit run app.py --server.address=0.0.0.0

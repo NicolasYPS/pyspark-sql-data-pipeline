@@ -1,0 +1,4 @@
+pyspark==3.5.1
+streamlit==1.36.0
+pandas==2.2.2
+setuptools>=69

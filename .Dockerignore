@@ -1,0 +1,7 @@
+# Evita mandar coisas desnecessárias para o build
+__pycache__/
+*.pyc
+*.log
+outputs/
+.env
+*.DS_Store

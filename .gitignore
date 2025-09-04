@@ -1,0 +1,33 @@
+# Ambientes virtuais
+.venv/
+env/
+venv/
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs temporários
+*.log
+
+# Saídas do Spark
+outputs/
+
+# Arquivos locais de IDEs/editores
+.vscode/
+.idea/
+*.iml
+
+# Mac/Linux/Windows lixos de SO
+.DS_Store
+Thumbs.db
+
+# Arquivos de build temporários do Docker
+*.egg-info/
+dist/
+build/
+
+# Configs de Streamlit locais
+.streamlit/
